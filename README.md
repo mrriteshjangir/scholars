@@ -1,11 +1,11 @@
-# scholars
+# Scholars Space
 
 Next.js (CSR-focused) version of Scholars Space with static export support.
 
 ## Run locally
 
 ```bash
-npm install
+npm ci
 npm run dev
 ```
 
@@ -26,7 +26,7 @@ This repo is configured for project-site hosting at `/scholars`.
 
 1. Push code to `main`
 2. GitHub Action builds and deploys automatically
-3. Open: `https://<your-username>.github.io/scholars/`
+3. Open: `https://mrriteshjangir.github.io/scholars/`
 
 Required GitHub setting:
 - Repository `Settings` -> `Pages` -> `Source`: `GitHub Actions`
@@ -35,3 +35,7 @@ Required GitHub setting:
 
 - Default language: Hindi
 - Navbar switch: Hindi/English toggle
+
+## Development notes
+
+Use Node.js 22 and the committed npm lockfile for reproducible installs. The production build is a static export, so server-side Next.js features are not available. The configured production base path is `/scholars`; adjust `next.config.mjs` when hosting at a different path.
